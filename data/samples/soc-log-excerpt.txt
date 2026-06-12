@@ -1,0 +1,3 @@
+2026-06-12T11:00:01Z proxy01 GET http://updates.example-lab.test/payload.bin src=10.10.5.23 dst=198.51.100.77 user=analyst@example.org
+2026-06-12T11:00:07Z edr01 file_hash=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa path=C:\Users\analyst\Downloads\payload.bin
+2026-06-12T11:01:20Z dns01 query=updates.example-lab.test answer=198.51.100.77
